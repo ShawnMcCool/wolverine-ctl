@@ -45,6 +45,7 @@ through Linux `hidraw`. The gamepad itself stays with the normal kernel driver
 | Wolverine V3 Pro 8K PC, USB cable | `1532:0a57` | Tested |
 | Wolverine V3 Pro 8K PC, 2.4 GHz receiver | `1532:0a59` | Tested |
 | Wolverine V4 Pro, PC HID mode (Function + Menu + Y) | `1532:0a79` | Same protocol, tested by [hyprdeck-razer](https://github.com/mikkeyboi/hyprdeck-razer); not tested with wolverine-ctl |
+| Wolverine V4 Tournament Edition, PC HID mode (Function + Menu + Y) | `1532:0a7d` | Same protocol, tested with wolverine-ctl |
 
 Not supported: the original Wolverine V3 Pro (`1532:0a3f`), which uses a
 different protocol.
@@ -137,7 +138,7 @@ wolverine-ctl [--device SERIAL|PATH] [--profile N] COMMAND [ARGS]
 Keys F13–F24 are useful for the paddles: no regular keyboard has them, so
 they never clash with typing. Bind them in your desktop or game.
 
-On the V4 Pro, `default` restores the firmware default. The V3 Pro 8K PC has
+On the V4 Pro (as well as V4 TE), `default` restores the firmware default. The V3 Pro 8K PC has
 no separate default: its factory setting for M1–M6 is `off`.
 
 Changes apply to the active onboard profile. Use `--profile N` to change

@@ -57,6 +57,16 @@ var Models = []Model{
 		Verified:        false,
 		Source:          "Same protocol, verified by hyprdeck-razer; not tested with wolverine-ctl",
 	},
+	{
+		Name:            "Razer Wolverine V4 Tournament Edition (PC HID mode)",
+		VendorID:        RazerVendorID,
+		ProductID:       0x0a7d,
+		ConfigInterface: 1,
+		PollingRates:    allRates,
+		Assignments:     mapping.Dialect{TargetZeroDisables: false},
+		Verified:        true,
+		Source:          "Tested with wolverine-ctl, firmware 1.0.21, 2026-12-03",
+	},
 }
 
 // Lookup returns the model with this USB identity.
